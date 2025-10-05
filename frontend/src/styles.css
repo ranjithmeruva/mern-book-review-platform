@@ -1,0 +1,10 @@
+body{ font-family: Arial, sans-serif; padding: 12px; background:#fafafa; color:#111; }
+body.dark{ background:#111; color:#eee; }
+.nav{ display:flex; gap:12px; margin-bottom:12px; align-items:center }
+.form{ max-width:640px; display:flex; flex-direction:column; gap:8px }
+.book-item{ border-bottom:1px solid #ddd; padding:8px 0 }
+.pagination{ margin-top:12px }
+.review{ border:1px solid #eee; padding:8px; margin-bottom:8px }
+input, textarea, select { padding:8px; border:1px solid #ccc; border-radius:4px; }
+button { padding:8px 12px; border-radius:6px; }
+body.dark input, body.dark textarea { background:#222; color:#eee; border-color:#333; }
